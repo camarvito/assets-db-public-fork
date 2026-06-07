@@ -1,0 +1,52 @@
+# ---------- Dependências ----------
+node_modules/
+.pnpm-store/
+
+# ---------- Build / saída ----------
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# ---------- Next.js ----------
+.next/
+.vercel/
+
+# ---------- Prisma ----------
+# Cliente gerado (fica dentro de node_modules, mas garante caso mudem o output)
+**/generated/prisma/
+
+# ---------- Variáveis de ambiente (NÃO versionar segredos) ----------
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# ---------- Logs ----------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Cobertura / testes ----------
+coverage/
+.nyc_output/
+
+# ---------- Cache de ferramentas ----------
+.cache/
+.turbo/
+.eslintcache
+
+# ---------- Editores / IDEs ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- Sistema operacional ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Docker (dados de volume locais, se mapeados) ----------
+postgres-data/

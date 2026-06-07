@@ -1,0 +1,13 @@
+# Next.js
+/.next/
+/out/
+
+# Produção
+/build/
+
+# Debug
+*.tsbuildinfo
+next-env.d.ts
+
+# Variáveis locais
+.env*.local
